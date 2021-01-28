@@ -7,7 +7,8 @@ This page documents `platform` values available for use in `screenshot` members.
 
 ## OS-specific values
 
-* "chromebook" - For Google’s Chromebooks
+* "android" - For Google’s Android
+* "chromeos" - For Google’s ChromeOS
 * "ios" - For Apple’s iOS
 * "kaios" - For KaiOS devices
 * "macos" - For Apple’s macOS
